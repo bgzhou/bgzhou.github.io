@@ -49,7 +49,7 @@ To simultaneously improve spectral and energy efficiencies, reduce overhead and 
 
 ### <font color=CornflowerBlue>2. Spectral- and Energy-Efficient BD-RIS and Multiport Wireless Systems</font>
 
-<img src='/images/BDRIS_Multiport_Overview.png' width="1200" alt="Conceptual overview of BD-RIS propagation control and MiLAC analog precoding and combining" />
+<img src='/images/BDRIS_Multiport_Overview.png' width="1200" alt="Resource-constrained architecture design for BD-RIS and MiLAC, with learned sparse and effective TAC connections" />
 
 Beyond-diagonal reconfigurable intelligent surfaces (BD-RISs) and reconfigurable multiport microwave networks offer programmable control over **wireless propagation and analog signal processing**. BD-RISs shape the propagation environment through tunable interconnections among reflecting elements, while microwave linear analog computers (MiLACs) implement precoding and combining directly in the analog domain. Both motivate architecture designs that improve communication performance without excessive circuit complexity.
 
