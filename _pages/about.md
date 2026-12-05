@@ -19,7 +19,7 @@ redirect_from:
 
 Binggui Zhou (周炳贵) received his Ph.D. degree in Electrical and Computer Engineering from the **University of Macau**, Macao, China, in 2024, with the State Key Laboratory of Internet of Things for Smart City (SKL-IOTSC) and under the supervision of [Prof. Shaodan Ma (IEEE Senior Member, IEEE ComSoc Distinguished Lecturer](https://fic.um.edu.mo/people/shaodanma/). He is currently a Marie Curie Fellow with the Department of Computer Science, Faculty of Electrical Engineering, Mathematics and Computer Science, **Delft University of Technology**, Delft, The Netherlands, working with [Prof. Arash Asadi (IEEE Senior Member)](https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/software-technology/embedded-systems/personnel-pages/arash-asadi). From Sept. 2024 to Aug. 2026, he was a Postdoctoral Research Associate with the Department of Electrical and Electronic Engineering, Faculty of Engineering, **Imperial College London**, London, United Kingdom, working with [Prof. Bruno Clerckx (IEEE Fellow, IEEE ComSoc Distinguished Lecturer)](https://profiles.imperial.ac.uk/b.clerckx).
 
-Dr. Zhou's research interests lie in artificial intelligence (AI) and AI-native wireless systems, with a focus on massive MIMO, reconfigurable intelligent surface (RIS), and integrated sensing and communications (ISAC). He has published more than 30 papers in top-tier journals and flagship international conferences (e.g., IEEE TWC, IEEE TCOM, IEEE RBME, KBS, IEEE IoT-J, IEEE TNSE, IEEE TVT, IEEE WCL). His research interests lie in artificial intelligence (AI) and AI-native wireless systems, with a focus on massive MIMO, reconfigurable intelligent surface (RIS), and integrated sensing and communications (ISAC). He serves as an **Associate Editor for IEEE WCL**. He has served as a **General Co-Chair for workshops in IEEE GLOBECOM 2026 and IEEE/CIC ICCC 2026**. He also serves as a **Committee Member of the 2nd UK Working Committee of the China Institute of Communications (CIC)**. He was a recipient of the European Union's **Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowship**.
+Dr. Zhou's research interests lie in artificial intelligence (AI) and AI-native wireless systems, with a focus on massive MIMO, reconfigurable intelligent surface (RIS), and integrated sensing and communications (ISAC). He has published more than 30 papers in top-tier journals and flagship international conferences (e.g., IEEE TWC, IEEE TCOM, IEEE RBME, KBS, IEEE IoT-J, IEEE TNSE, IEEE TVT, IEEE WCL). His research interests lie in artificial intelligence (AI) and AI-native wireless systems, with a focus on massive MIMO, reconfigurable intelligent surface (RIS), and integrated sensing and communications (ISAC). He serves as an **Associate Editor for IEEE WCL**. He has served as a **General Co-Chair for workshops in IEEE GLOBECOM 2026 and IEEE/CIC ICCC 2026**. He also serves as a **Committee Member of the 2nd UK Working Committee of the China Institute of Communications (CIC)**. He was a recipient of the European Union's **Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowship** and the **2026 IEEE Engineering in Medicine and Biology Society (EMBS) Best Paper Award**.
 
 <!-- Binggui Zhou (周炳贵) received his B.Eng. degree in Electrical Engineering from Jinan University, Zhuhai, China, in 2018, and his M.Sc. degree and Ph.D. degree in Electrical and Computer Engineering from the University of Macau, Macao, China, in 2021 and 2024, respectively, with the State Key Laboratory of Internet of Things for Smart City (SKL-IOTSC) and under the supervision of [Prof. Shaodan Ma (IEEE Senior Member, IEEE ComSoc Distinguished Lecturer, Associate Director of the SKL-IOTSC)](https://www.fst.um.edu.mo/personal/shaodanma/). -->
 
@@ -45,7 +45,9 @@ Please consider submitting your latest research and joining our workshop!
 
 # 🔥 News
 
-- 2026-10-16 **<font color=Fuchsia>New publication</font>**: One co-authored paper [Joint Training Scattering Matrix Learning and Channel Estimation for Beyond-Diagonal Reconfigurable Intelligent Surfaces](https://ieeexplore.ieee.org/document/11739613) has been published in ***IEEE Transactions on Wireless Communications***, vol. 25, pp. 25146–25162, 2026.
+- 2026-11-23 **<span style="color: Red;">Award</span>**: We have received the **2026 IEEE EMBS Best Paper Award** for our paper [Natural Language Processing for Smart Healthcare](https://ieeexplore.ieee.org/abstract/document/9904944)!
+
+- 2026-10-16 **<font color=Fuchsia>New publication</font>**: One co-authored paper [Joint Training Scattering Matrix Learning and Channel Estimation for Beyond-Diagonal Reconfigurable Intelligent Surfaces](https://ieeexplore.ieee.org/document/11739613) has been published in ***IEEE Transactions on Wireless Communications***.
 
 - 2026-09-01 I have joined the Department of Computer Science, Delft University of Technology as a Marie Curie Fellow.
 
@@ -74,6 +76,10 @@ Please consider submitting your latest research and joining our workshop!
 
 **[👉 View all news and past updates](/news/)** 
 
+
+# 🏆 Recognition and Awards
+
+- **2026 IEEE EMBS Best Paper Award** for [Natural Language Processing for Smart Healthcare](https://ieeexplore.ieee.org/abstract/document/9904944)
 
 # 🔎 Research Highlights
 
