@@ -15,6 +15,9 @@ main:
   - title: "Research"
     url: "/research/"
 
+  - title: "Project"
+    url: "/project/"
+
   - title: "Academic Services"
     url: "/service/"
 
