@@ -77,10 +77,6 @@ Please consider submitting your latest research and joining our workshop!
 **[👉 View all news and past updates](/news/)** 
 
 
-# 🏆 Recognition and Awards
-
-- **2026 IEEE EMBS Best Paper Award** for [Natural Language Processing for Smart Healthcare](https://ieeexplore.ieee.org/abstract/document/9904944)
-
 # 🔎 Research Highlights
 
 My research mainly focuses on **Machine Learning and Data Science** as well as their applications in **Wireless Communications, Wireless Sensing, and Smart Healthcare**. 
