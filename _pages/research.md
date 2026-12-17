@@ -47,27 +47,8 @@ To simultaneously improve spectral and energy efficiencies, reduce overhead and 
 
 </div>
 
-### <font color=CornflowerBlue>2. Spectral- and Energy-Efficient BD-RIS and Multiport Wireless Systems</font>
 
-<img src='/images/BDRIS_Multiport_Overview.png' width="1200" alt="Resource-constrained architecture design for BD-RIS and MiLAC, with learned sparse and effective TAC connections" />
-
-Beyond-diagonal reconfigurable intelligent surfaces (BD-RISs) and reconfigurable multiport microwave networks offer programmable control over **wireless propagation and analog signal processing**. BD-RISs shape the propagation environment through tunable interconnections among reflecting elements, while microwave linear analog computers (MiLACs) implement precoding and combining directly in the analog domain. Both motivate architecture designs that improve communication performance without excessive circuit complexity.
-
-Practical hardware introduces a fundamental design challenge: **more interconnections do not always yield better performance**. Mutual coupling, component losses, and finite-resolution tuning affect BD-RIS operation. In lossy MiLACs, additional interconnections can improve interference suppression, but also accumulate hardware losses and power consumption. Consequently, architecture selection and hardware configuration must account for the tradeoff between spectral efficiency (SE), energy efficiency (EE), and circuit complexity.
-
-For **non-ideal BD-RISs**, we develop a learning-based two-tier architecture discovery framework that couples an architecture generator with a graph-neural-network-based performance optimizer. It learns useful interconnections under a specified circuit-complexity budget and optimizes their configurations while accounting for mutual coupling, component losses, or discrete-valued tuning. The numerical studies show that increasing connectivity can be detrimental in lossy BD-RISs and that circuit complexity and tuning resolution can compensate for each other's limitations.
-
-For **lossy MiLAC-aided MIMO**, we jointly learn transmitter/receiver architectures, analog beamforming configurations, and power allocation under separate SE- and EE-oriented objectives. The framework combines a differentiable architecture generator, physics-informed capacitance learning, and a physics-constrained differentiable water-filling layer. A dual-rate loss structure addresses shortcut learning during training. Simulations demonstrate that **objective-dependent, asymmetrically sparse architectures** can outperform fixed stem-connected and fully connected baselines under the studied loss models, exposing the SE–EE tradeoff in analog-computing-assisted MIMO.
-
-<div class="notice--info" markdown="1">
-
-**[J1]** **Binggui Zhou** and Bruno Clerckx, “Beyond-Diagonal RIS Under Non-Idealities: Learning-Based Architecture Discovery and Optimization,” **IEEE Transactions on Wireless Communications**, vol. 25, pp. 20606-20622, 2026. [Published Version](https://ieeexplore.ieee.org/document/11631638) \| [Preprint](https://arxiv.org/abs/2510.15701)
-
-**[J2]** **Binggui Zhou** and Bruno Clerckx, “Lossy Microwave Linear Analog Computer (MiLAC) for Future MIMO: Learning-based Architecture Designs for Spectral and Energy Efficiency Maximization,” submitted to **IEEE Transactions on Mobile Computing**. [Preprint](https://arxiv.org/abs/2606.02369)
-
-</div>
-
-### <font color=CornflowerBlue>3. Out-of-Band Modality Empowered Wireless Communications</font>
+### <font color=CornflowerBlue>2. Out-of-Band Modality Empowered Wireless Communications</font>
 
 Vision-aided multi-user sensing and communications prototyping system:
 
@@ -84,7 +65,7 @@ Details of the prototyping system can be found in our [Lab Pages](https://www.fs
 </div>
 
 
-### <font color=CornflowerBlue>4. Pratical Verifications of Machine Learning Empowered Wireless Communications</font>
+### <font color=CornflowerBlue>3. Pratical Verifications of Machine Learning Empowered Wireless Communications</font>
 
 (1) Check out [Our Solution](https://mp.weixin.qq.com/s/iZAZn3NxvLZKTBuukFsbsQ) to the **First 6G AI Competition** held by the Guangdong OPPO Mobile Communications Corp., Ltd, which won the **Second Prize** and ranked **2/727 teams**.
 
