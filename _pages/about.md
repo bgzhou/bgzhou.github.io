@@ -21,12 +21,6 @@ Binggui Zhou (周炳贵) is currently a **Marie Curie Postdoctoral Fellow** with
 
 Dr. Zhou's research focuses on **artificial intelligence (AI) and AI-native wireless systems, encompassing intelligent communication, sensing, and computing**, with particular interests in massive MIMO, reconfigurable intelligent surface (RIS), integrated sensing and communications (ISAC), and analog computing. He has published more than 30 papers in top-tier journals and flagship international conferences (e.g., **IEEE TWC**, **IEEE TCOM**, **IEEE RBME**, **KBS**, **IEEE TNSE**, **IEEE TVT**, **IEEE WCL**). He serves as an **Associate Editor for IEEE WCL**. He has served as a **General Co-Chair for workshops in IEEE GLOBECOM 2026 and IEEE/CIC ICCC 2026**. He was a recipient of the European Union's **Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowship** and the **2026 IEEE Engineering in Medicine and Biology Society (EMBS) Best Paper Award**.
 
-<!-- Binggui Zhou (周炳贵) received his B.Eng. degree in Electrical Engineering from Jinan University, Zhuhai, China, in 2018, and his M.Sc. degree and Ph.D. degree in Electrical and Computer Engineering from the University of Macau, Macao, China, in 2021 and 2024, respectively, with the State Key Laboratory of Internet of Things for Smart City (SKL-IOTSC) and under the supervision of [Prof. Shaodan Ma (IEEE Senior Member, IEEE ComSoc Distinguished Lecturer, Associate Director of the SKL-IOTSC)](https://www.fst.um.edu.mo/personal/shaodanma/). -->
-
-<!-- He serves as a reviewer for many top-tier journals (e.g., IEEE JSAC, IEEE TWC, IEEE TMC, IEEE TCOM, IEEE WCM, IEEE CM, IEEE TASE, PR, KBS, EAAI), and as a Technical Program Committee (TPC) member for several flagship international conferences (e.g., IEEE GLOBECOM, IEEE ICC, and IEEE VTC). -->
-
- <!-- with total <a href='https://scholar.google.com/citations?user=2RwBacMAAAAJ&hl=en'><img src='https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2Fbgzhou%2Fbgzhou.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations'></a> citations -->
-
 <!-- # 🚀 Call for Papers
 
 - **Call for Workshop Papers**: [IEEE GLOBECOM 2026 Workshop on Intelligent Surfaces and Analog Computing](https://globecom2026.ieee-globecom.org/events/ws-36-ieee-globecom-2026-workshop-proposal-intelligent-surfaces-and-analog-computing-0)
@@ -53,7 +47,7 @@ Please consider submitting your latest research and joining our workshop!
 
 - 2026-10-16 **<font color=Fuchsia>New publication</font>**: One co-authored paper [Joint Training Scattering Matrix Learning and Channel Estimation for Beyond-Diagonal Reconfigurable Intelligent Surfaces](https://ieeexplore.ieee.org/document/11739613) has been published in ***IEEE Transactions on Wireless Communications***.
 
-- 2026-09-01 I have joined the Department of Computer Science, Delft University of Technology as a Marie Curie Fellow.
+- 2026-09-01 I have joined the Department of Computer Science, Delft University of Technology as a Marie Curie Postdoctoral Fellow.
 
 - 2026-07-20 **<font color=Fuchsia>New publication</font>**: One paper titled [Beyond-Diagonal RIS Under Non-Idealities: Learning-Based Architecture Discovery and Optimization](https://ieeexplore.ieee.org/document/11631638) has been accepted by ***IEEE Transactions on Wireless Communications***.
 

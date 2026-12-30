@@ -7,7 +7,7 @@ author_profile: true
 
 # 🔎 Research
 
-[**Research Interests**](#research-interests) | [**Research Highlights**](#research-highlights) | [**Collaborators**](#collaborators)
+[**Research Interests**](#research-interests) | [**Research Highlights**](#research-highlights) <!-- | [**Collaborators**](#collaborators) -->
 ## <font color=MediumAquaMarine>Research Interests</font>
 
 
@@ -88,8 +88,10 @@ The dual-attention-based CSI feedback model (left) and the quantization ensemble
 
 <!-- ### Other Topics, such as machine learning methodology -->
 
+<!--
 ## Collaborators
 
 I collaborate closely with [Prof. Shaodan Ma (Professor, University of Macau)](https://scholar.google.co.uk/citations?user=43edNugAAAAJ&hl=en), [Prof. Guanghua Yang (Professor, IET Fellow, Jinan University)](https://scholar.google.co.uk/citations?user=0GaD5AEAAAAJ&hl=en), [Prof. Bruno Clerckx (Professor, IEEE Fellow, Imperial College London)](https://profiles.imperial.ac.uk/b.clerckx), [Prof. Xi Yang (Professor, East China Normal University)](https://faculty.ecnu.edu.cn/_s15/yx2/main.psp), [Prof. Feifei Gao (Professor, IEEE Fellow, Tsinghua University)](https://scholar.google.com/citations?user=_VDYtKMAAAAJ&hl=en), [Prof. Zheng Shi (Professor, Jinan University)](https://scholar.google.com/citations?user=_DQ7HfQAAAAJ&hl=en), [Prof. Qing Xue (Associate Professor, Chongqing University of Posts and Telecommunications)](https://scholar.google.com/citations?user=kK2thisAAAAJ&hl=zh-CN), [Prof. Weiqiang Tan (Professor, Guangzhou University)](https://aicom.gzhu.edu.cn/info/1160/1033.htm), and [Dr. Jintao Wang (Postdoctoral Researcher, University of Macau)](https://scholar.google.com/citations?hl=zh-CN&user=dkQrb10AAAAJ) on wireless communications, and with [Prof. Yunxuan Dong (Assistant Professor, Guangxi University)](https://scholar.google.com/citations?user=dYcYJfUAAAAJ&hl=en&authuser=1) on applied data mining.
 
 Feel free to [drop me an email](mailto:binggui.zhou@imperial.ac.uk) if you would like to collaborate with me.
+-->

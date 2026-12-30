@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 # 💼 Professional Experience
-- Sep. 2026 - present, **Marie Curie Fellow**, Department of Computer Science, **Delft University of Technology**
+- Sep. 2026 - present, **Marie Curie Postdoctoral Fellow**, Department of Computer Science, **Delft University of Technology**
 
 - Sep. 2024 - Aug. 2026, **Postdoctoral Research Associate**, Department of Electrical and Electronic Engineering, **Imperial College London**
 
@@ -19,11 +19,11 @@ author_profile: true
 
 
 # 🏆 Recognition and Awards
-- Nov. 2026, **IEEE Engineering in Medicine and Biology Society (EMBS) Best Paper Award** for [Natural Language Processing for Smart Healthcare](https://ieeexplore.ieee.org/abstract/document/9904944)
-- Feb. 2025, **Seal of Excellence** under the European Commission's Horizon Europe Marie Skłodowska-Curie Actions (MSCA) Call
-- May 2023, **Winning Prize** of the First 6G Intelligent Wireless Communication System Competition (Ranking 9/1252), as the Captain
-- Apr. 2022, **Second Prize** of the First 6G AI Competition (Ranking 2/727), Individual Participant
-- May 2018, **Second Prize** of the ASC Student Supercomputer Challenge, as the Captain
+- Nov. 2026, **IEEE Engineering in Medicine and Biology Society (EMBS) Best Paper Award** (1/4)
+- Feb. 2025, **Seal of Excellence** under the European Commission's Horizon Europe Marie Skłodowska-Curie Actions (MSCA) Call (1/1)
+- May 2023, **Winning Prize** of the First 6G Intelligent Wireless Communication System Competition (Overall Ranking 9/1252), as the Captain (1/4)
+- Apr. 2022, **Second Prize** of the First 6G AI Competition (Overall Ranking 2/727), Individual Participant (1/1)
+- May 2018, **Second Prize** of the ASC Student Supercomputer Challenge, as the Captain (2/6)
 
 
 <!--
