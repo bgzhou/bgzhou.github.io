@@ -45,6 +45,10 @@ Please consider submitting your latest research and joining our workshop!
 
 # 🔥 News
 
+- 2026-12-29 **<font color=Blue>New preprint</font>**: One paper titled [Observing More with Few Active Elements: Exploiting Interconnections for Low-Overhead Channel Estimation in Semi-Passive BD-RIS](https://arxiv.org/abs/2612.46552) is now available on arXiv.
+
+- 2026-12-23 **<font color=Blue>New preprint</font>**: One co-authored paper titled [Environment-Aware Beam Prediction under Asynchronous Multimodal Observations](https://arxiv.org/abs/2612.39279) is now available on arXiv.
+
 - 2026-11-23 **<span style="color: Red;">Award</span>**: We have received the **2026 IEEE EMBS Best Paper Award** for our paper [Natural Language Processing for Smart Healthcare](https://ieeexplore.ieee.org/abstract/document/9904944)!
 
 - 2026-10-16 **<font color=Fuchsia>New publication</font>**: One co-authored paper [Joint Training Scattering Matrix Learning and Channel Estimation for Beyond-Diagonal Reconfigurable Intelligent Surfaces](https://ieeexplore.ieee.org/document/11739613) has been published in ***IEEE Transactions on Wireless Communications***.
@@ -52,26 +56,6 @@ Please consider submitting your latest research and joining our workshop!
 - 2026-09-01 I have joined the Department of Computer Science, Delft University of Technology as a Marie Curie Fellow.
 
 - 2026-07-20 **<font color=Fuchsia>New publication</font>**: One paper titled [Beyond-Diagonal RIS Under Non-Idealities: Learning-Based Architecture Discovery and Optimization](https://ieeexplore.ieee.org/document/11631638) has been accepted by ***IEEE Transactions on Wireless Communications***.
-
-- 2026-06-01 **<font color=Blue>New submission</font>**: One paper titled [Lossy Microwave Linear Analog Computer (MiLAC) for Future MIMO: Learning-based Architecture Designs for Spectral and Energy Efficiency Maximization](https://arxiv.org/abs/2606.02369) has been submitted to ***IEEE Transactions on Mobile Computing*** for possible publication.
-
-- 2026-05-19 **<font color=Blue>New submission</font>**: One co-authored paper titled [Low-Complexity Channel Estimation Framework for Non-Square UPA-Assisted XL-MIMO Systems](https://arxiv.org/abs/2607.18744) has been submitted to ***IEEE Transactions on Wireless Communications*** for possible publication.
-
-- 2026-04-22 **<font color=Fuchsia>New publication</font>**: One co-authored paper titled [Deep Learning Based Channel Extrapolation for Dual-Band Massive MIMO Systems](https://ieeexplore.ieee.org/document/11501820) has been accepted by ***IEEE Wireless Communications Letters***.
-
-- 2026-04-04 **<font color=Green>Service</font>**: Two workshop proposals on "Intelligent Surfaces and Analog Computing" have been accepted by [IEEE GLOBECOM 2026](https://globecom2026.ieee-globecom.org/) and [IEEE/CIC ICCC 2026](https://iccc2026.ieee-iccc.org/), respecctively. Please consider submit your related research to our workshops!
-
-- 2026-03-27 **<font color=Blue>New submission</font>**: One co-authored paper titled [Joint Training Scattering Matrix Learning and Channel Estimation for Beyond-Diagonal Reconfigurable Intelligent Surfaces](https://arxiv.org/abs/2603.25299) has been submitted to ***IEEE Transactions on Wireless Communications*** for possible publication.
-
-- 2026-03-05 **<font color=Green>Service</font>**: I have joined the Editorial Board of [***IEEE Wireless Communications Letters***](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962382) as an Associate Editor.
-
-- 2026-02-09 **<font color=Orange>Project</font>**: Glad to share that I have been awarded the European Union's **Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships** during the 2025 call (**success rate: 9.6%**).  I will move to [Delft University of Technology](https://www.tudelft.nl/en/), Netherlands, to start my project: **ISACare - Integrated WiFi Sensing and Communication for Sustainable and Robust Digital Health Monitoring**.
-
-- 2026-02-06 **<font color=Fuchsia>New publication</font>**: One co-authored paper titled [Sequence-Model-Based Joint CSI Feedback and Dynamic Multiuser Precoding for FDD Massive MIMO Systems]() has been accepted to ***IEEE INFOCOM 2026 WORKSHOPS - DeepWireless: Deep Learning for Wireless Communications, Sensing, and Security***.
-
-- 2026-01-08 **<font color=Fuchsia>New publication</font>**: One co-authored paper titled [Intelligent Angle Map-based Beam Alignment for RIS-aided mmWave Communication Networks](https://ieeexplore.ieee.org/document/11347574) has been accepted by ***IEEE Transactions on Network Science and Engineering***.
-
-- 2026-01-05 **<font color=Fuchsia>New publication</font>**: One co-authored paper titled [Out-of-Band Modality Synergy Based Multi-User Beam Prediction and Proactive BS Selection with Zero Pilot Overhead](https://ieeexplore.ieee.org/document/11358948) has been accepted by ***IEEE Transactions on Communications***.
 
 
 **[👉 View all news and past updates](/news/)** 
